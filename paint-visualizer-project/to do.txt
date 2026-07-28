@@ -1,0 +1,19 @@
+
+V 0.2
+
+1. node crop (select a point to start crop line second selected point to complete a line, for direction change a third click to continue the crop line using the second node as an origin point & continuing as chain until user selects a colour for the enclosed region. this should have a validate button to implement changes and edit button for changes and updates)
+2. draw crop (when selected user can draw a line around an area or object using touch or cursor then select colour for the particular crop)
+3. shapes (all shapes, 3D, 2D, 1D, & draw shape where user can create a shape by drawing using cursor or touch)
+4. add to paint finish (Metalic, Candy paint, prymer)
+5. Enhance templetes (with movable/adjustable objects)
+6. add objects (sourced online and also uploaded with capability of removing backround to create distinctive custome objects during upload process)
+7. activate layers and (top, floor & "Define Layer" Option(where user can define conditions))
+8. Smartphone and tablet adaptation & compatability
+9. Log in and Registration (acount type:Economy, Stardard, Delux), (ID: Artist, Painter, Hobby), (location details), (Profile pic icon at the top, when clicked during registration user can upload local file or select from a tray of paintjob tools simple icons (matte clours selector for primary and secondary colour depending on the app generated icons layers and shapes) (email/Phone confirmation during registration) (pasword recovery via mail or phone number))
+10.DB (Supabase, vercel) realtime intergration to api and frontend (study system structure to create relationships queries, tables)
+11. admin tool (bridge where can make chages to the stracture graphicaly, add/delete special users, manage acount previlages(auto: filter using acount type, adjust when client upgrades))
+
+*********************************************************************************************************
+. deployement. (Git repository: SSC Visualizer git@github.com:leseiyo/SSC.git, Vercel project: SSC Visualizer, Supabase: SSC Visualizer DB Pass-@Ps1Segein22)*
+*********************************************************************************************************
+
